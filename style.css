@@ -1,0 +1,83 @@
+/* ================= GLOBAL STYLES ================= */
+/* Reset margin, padding, and center-align all text */
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* ================= PAGE HEADER ================= */
+/* Main heading styling */
+h1 {
+    background-color: #1d1128; /* Dark purple background */
+    color: #e5d4ed; /* Light purple text */
+    height: 5rem; /* Fixed height */
+    line-height: 5rem; /* Vertically center the text */
+}
+
+/* ================= CHOICES ================= */
+/* Each choice container (Rock, Paper, Scissors) */
+.choice {
+    height: 170px;
+    width: 170px;
+    border-radius: 50%; /* Circle shape */
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Center the image inside */
+}
+
+/* Hover effect on choices */
+.choice:hover {
+    cursor: pointer;
+    background-color: #1d1128; /* Dark background on hover */
+}
+
+/* Choice images */
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover; /* Ensure image covers container */
+    border-radius: 50%; /* Round images */
+}
+
+/* Container for all three choices */
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 3rem; /* Space between each choice */
+}
+
+/* ================= SCORE BOARD ================= */
+/* Score board container */
+.score-board {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    gap: 5rem; /* Space between user and computer scores */
+}
+
+/* Individual score styling */
+#user-score, #computer-score {
+    color: #514F59; /* Grayish color */
+    font-size: 5rem; /* Large font for scores */
+}
+
+/* ================= MESSAGE CONTAINER ================= */
+/* Container for the game message */
+.msg-container {
+    margin-top: 5rem;
+}
+
+/* Message text styling */
+#msg {
+    background-color: #1d1128; /* Dark purple background */
+    color: #e5d4ed; /* Light purple text */
+    font-size: 2rem;
+    display: inline; /* Inline display */
+    padding: 1rem; /* Padding around text */
+    border-radius: 1rem; /* Rounded edges */
+}
